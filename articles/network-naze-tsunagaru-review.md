@@ -3,7 +3,7 @@ title: "「ネットワークはなぜつながるのか」を読んで、アプ
 emoji: "🌐"
 type: "tech"
 topics: ["ネットワーク", "tcpip", "aws", "cdn", "読書"]
-published: false
+published: true
 ---
 
 :::message
